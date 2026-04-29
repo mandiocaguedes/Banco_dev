@@ -1,0 +1,78 @@
+body {
+    background-color: #2e1a47;
+    color: white;
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+.bank-card {
+    background: linear-gradient(145deg, #5a3d8a, #3b2663);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+    margin-bottom: 20px;
+}
+
+.balance-section h2 {
+    font-size: 2.5rem;
+    margin: 10px 0;
+}
+
+#amount-input {
+    width: 100%;
+    padding: 15px;
+    border-radius: 10px;
+    border: none;
+    margin: 20px 0;
+    text-align: center;
+    font-size: 1.2rem;
+}
+
+.button-group {
+    display: flex;
+    gap: 10px;
+}
+
+button {
+    flex: 1;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    align-content: center;
+}
+
+.btn-deposit { background-color: #2ecc71; }
+.btn-pix { background-color: #e74c3c; }
+
+.btn-deposit:hover { background-color: #27ae60; }
+.btn-pix:hover { background-color: #c0392b; }
+
+.history {
+    text-align: left;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 10px;
+    margin-bottom: 5px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+}
